@@ -16,25 +16,7 @@
 
 ---
 
-## `01 // GITHUB_SIGNAL`
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rishikeshsanin&theme=transparent&hide_border=true&ring=67e8f9&fire=a78bfa&currStreakLabel=67e8f9&sideLabels=cbd5e1&dates=64748b" height="165" alt="GitHub streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rishikeshsanin&theme=github_dark" width="95%" alt="GitHub profile details" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Rishikeshsanin&theme=github_dark" height="150" alt="Most used languages by commits" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rishikeshsanin&theme=github_dark" height="150" alt="GitHub stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Rishikeshsanin&theme=github_dark&utcOffset=5.5" height="150" alt="Productive coding time" />
-</div>
-
----
-
-## `02 // WHO_AM_I`
+## `01 // WHO_AM_I`
 
 I'm a **final-year Computer Science student specializing in AI & ML at RV University**, focused on becoming the kind of engineer who can move from **model → API → product → deployment**.
 
@@ -51,6 +33,24 @@ status          = OPEN TO OPPORTUNITIES
 ```
 
 > I care about the complete engineering loop: **understand the problem, build the intelligence, engineer the product, test it, ship it, and make it presentable.**
+
+---
+
+## `02 // GITHUB_SIGNAL`
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rishikeshsanin&theme=transparent&hide_border=true&ring=67e8f9&fire=a78bfa&currStreakLabel=67e8f9&sideLabels=cbd5e1&dates=64748b" height="165" alt="GitHub streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rishikeshsanin&theme=github_dark" width="95%" alt="GitHub profile details" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Rishikeshsanin&theme=github_dark" height="150" alt="Most used languages by commits" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rishikeshsanin&theme=github_dark" height="150" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Rishikeshsanin&theme=github_dark&utcOffset=5.5" height="150" alt="Productive coding time" />
+</div>
 
 ---
 

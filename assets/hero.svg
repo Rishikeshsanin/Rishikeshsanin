@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050816"/>
+      <stop offset="0.52" stop-color="#0b1025"/>
+      <stop offset="1" stop-color="#07131c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="0.48" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="glowA">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#7dd3fc" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace}
+      .sans{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+      .pulse{animation:pulse 2.6s ease-in-out infinite}
+      .float{animation:float 5s ease-in-out infinite}
+      @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#grid)"/>
+  <circle cx="170" cy="75" r="220" fill="url(#glowA)"/>
+  <circle cx="1085" cy="325" r="250" fill="url(#glowB)"/>
+  <rect x="1" y="1" width="1198" height="418" rx="27" fill="none" stroke="url(#accent)" stroke-opacity="0.34"/>
+
+  <g transform="translate(70 62)">
+    <rect x="0" y="0" width="1060" height="34" rx="17" fill="#0f172a" stroke="#334155"/>
+    <circle cx="20" cy="17" r="5" fill="#fb7185"/>
+    <circle cx="39" cy="17" r="5" fill="#fbbf24"/>
+    <circle cx="58" cy="17" r="5" fill="#34d399"/>
+    <text x="86" y="22" class="mono" font-size="13" fill="#64748b">rishi@github: ~/career/engineering</text>
+  </g>
+
+  <g transform="translate(82 132)">
+    <text x="0" y="0" class="mono" font-size="16" fill="#34d399">$ whoami</text>
+    <text x="0" y="62" class="sans" font-size="50" font-weight="800" letter-spacing="1" fill="#f8fafc">RISHIKESH MUNNALURI</text>
+    <rect x="0" y="84" width="730" height="4" rx="2" fill="url(#accent)" opacity="0.9"/>
+    <text x="0" y="126" class="mono" font-size="21" fill="#c4b5fd">AI / ML Engineer</text>
+    <text x="218" y="126" class="mono" font-size="21" fill="#475569">×</text>
+    <text x="248" y="126" class="mono" font-size="21" fill="#67e8f9">Software Engineer</text>
+    <text x="0" y="168" class="sans" font-size="17" fill="#94a3b8">Building intelligent products • full-stack systems • production-minded ML</text>
+  </g>
+
+  <g transform="translate(82 334)">
+    <rect x="0" y="0" width="176" height="38" rx="19" fill="#052e2b" stroke="#10b981" stroke-opacity="0.45"/>
+    <circle cx="22" cy="19" r="5" fill="#34d399" class="pulse" filter="url(#softGlow)"/>
+    <text x="37" y="24" class="mono" font-size="13" fill="#a7f3d0">OPEN TO WORK</text>
+
+    <rect x="190" y="0" width="202" height="38" rx="19" fill="#11162b" stroke="#8b5cf6" stroke-opacity="0.45"/>
+    <text x="211" y="24" class="mono" font-size="13" fill="#ddd6fe">SWE • AI • ML</text>
+
+    <rect x="406" y="0" width="232" height="38" rx="19" fill="#071d29" stroke="#22d3ee" stroke-opacity="0.45"/>
+    <text x="427" y="24" class="mono" font-size="13" fill="#a5f3fc">BENGALURU, INDIA</text>
+  </g>
+
+  <g transform="translate(895 176)" class="float">
+    <circle cx="85" cy="85" r="74" fill="#0f172a" stroke="#334155"/>
+    <circle cx="85" cy="85" r="53" fill="none" stroke="#22d3ee" stroke-opacity="0.38"/>
+    <circle cx="85" cy="85" r="27" fill="#111827" stroke="#8b5cf6" stroke-opacity="0.55"/>
+    <circle cx="85" cy="85" r="7" fill="#34d399" filter="url(#softGlow)"/>
+    <g stroke="#67e8f9" stroke-opacity="0.55" stroke-width="1.4">
+      <path d="M85 58L50 34M85 58L122 37M58 88L26 92M112 88L145 98M68 106L45 139M103 108L125 143"/>
+    </g>
+    <g fill="#c4b5fd">
+      <circle cx="50" cy="34" r="5"/><circle cx="122" cy="37" r="5"/><circle cx="26" cy="92" r="5"/><circle cx="145" cy="98" r="5"/><circle cx="45" cy="139" r="5"/><circle cx="125" cy="143" r="5"/>
+    </g>
+  </g>
+</svg>

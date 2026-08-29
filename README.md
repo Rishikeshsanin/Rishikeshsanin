@@ -16,7 +16,25 @@
 
 ---
 
-## `01 // WHO_AM_I`
+## `01 // GITHUB_SIGNAL`
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rishikeshsanin&theme=transparent&hide_border=true&ring=67e8f9&fire=a78bfa&currStreakLabel=67e8f9&sideLabels=cbd5e1&dates=64748b" height="165" alt="GitHub streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rishikeshsanin&theme=github_dark" width="95%" alt="GitHub profile details" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Rishikeshsanin&theme=github_dark" height="150" alt="Most used languages by commits" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rishikeshsanin&theme=github_dark" height="150" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Rishikeshsanin&theme=github_dark&utcOffset=5.5" height="150" alt="Productive coding time" />
+</div>
+
+---
+
+## `02 // WHO_AM_I`
 
 I'm a **final-year Computer Science student specializing in AI & ML at RV University**, focused on becoming the kind of engineer who can move from **model → API → product → deployment**.
 
@@ -36,7 +54,7 @@ status          = OPEN TO OPPORTUNITIES
 
 ---
 
-## `02 // FEATURED_SYSTEMS`
+## `03 // FEATURED_SYSTEMS`
 
 <table>
 <tr>
@@ -130,7 +148,7 @@ A car and bike rental experience built around a strong visual system, interactiv
 
 ---
 
-## `03 // ENGINEERING_STACK`
+## `04 // ENGINEERING_STACK`
 
 <div align="center">
 
@@ -154,7 +172,7 @@ A car and bike rental experience built around a strong visual system, interactiv
 
 ---
 
-## `04 // HOW_I_BUILD`
+## `05 // HOW_I_BUILD`
 
 ```mermaid
 flowchart LR
@@ -172,19 +190,6 @@ flowchart LR
 | **Backend** | APIs, validation, business logic, databases, reliability |
 | **Frontend** | Responsive product UX, clarity, interaction, motion, accessibility |
 | **Delivery** | Git workflows, deployment, README quality, reproducibility, polish |
-
----
-
-## `05 // GITHUB_SIGNAL`
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rishikeshsanin&show_icons=true&theme=transparent&hide_border=true&title_color=67e8f9&text_color=cbd5e1&icon_color=a78bfa&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Rishikeshsanin&theme=transparent&hide_border=true&ring=67e8f9&fire=a78bfa&currStreakLabel=67e8f9&sideLabels=cbd5e1&dates=64748b" alt="GitHub streak" />
-</div>
-
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rishikeshsanin&bg_color=00000000&color=94a3b8&line=22d3ee&point=a78bfa&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-</div>
 
 ---
 
@@ -207,5 +212,11 @@ flowchart LR
 <br/><br/>
 
 <sub>AI/ML × Software Engineering × Product Thinking</sub>
+
+<br/><br/>
+
+<a href="https://github.com/NithinS74/NithinS74">
+  <img src="https://raw.githubusercontent.com/NithinS74/NithinS74/main/media/crab%26penguin.gif" width="400" alt="Penguin animation" />
+</a>
 
 </div>
